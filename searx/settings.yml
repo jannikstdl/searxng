@@ -250,6 +250,16 @@ plugins:
   searx.plugins.tracker_url_remover.SXNGPlugin:
     active: true
 
+  searx.plugins.proxy_filter.SXNGPlugin:
+    active: true
+
+
+# Configuration of the "Corporate proxy filter" plugin:
+#
+# proxy_filter:
+#   proxy_url: 'http://corporate-proxy.example.com:8080'
+#   check_timeout: 2.0
+#   cache_ttl: 3600
 
 # Configuration of the "Hostnames plugin":
 #
